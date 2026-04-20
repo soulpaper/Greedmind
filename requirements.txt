@@ -4,3 +4,6 @@ questdb
 python-dotenv
 pandas
 pydantic
+pytest
+pytest-mock
+requests-mock
