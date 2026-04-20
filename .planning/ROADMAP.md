@@ -18,7 +18,10 @@
   1. System automatically refreshes KIS OAuth tokens before expiry.
   2. WebSocket maintains connection for 24+ hours or recovers within 5 seconds of failure.
   3. Raw trade data is persisted to QuestDB and retrievable via SQL.
-**Plans**: TBD
+**Plans**: 3 plans
+- [ ] 01-01-PLAN.md — Environment setup and KIS OAuth2 implementation.
+- [ ] 01-02-PLAN.md — QuestDB persistence and sharded WebSocket manager.
+- [ ] 01-03-PLAN.md — End-to-end integration and verification.
 
 ### Phase 2: Real-time State & Basic Analysis
 **Goal**: Transform raw ticker data into actionable time-series windows and basic technical indicators.
@@ -64,7 +67,7 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Data Ingestion | 0/1 | Not started | - |
+| 1. Foundation & Data Ingestion | 0/3 | Not started | - |
 | 2. Real-time State & Basic Analysis | 0/1 | Not started | - |
 | 3. Advanced Pattern Detection | 0/1 | Not started | - |
 | 4. Signal Intelligence & Filtering | 0/1 | Not started | - |
