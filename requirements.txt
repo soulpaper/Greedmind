@@ -1,0 +1,6 @@
+requests
+websockets
+questdb
+python-dotenv
+pandas
+pydantic
