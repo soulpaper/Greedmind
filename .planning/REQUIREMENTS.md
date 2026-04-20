@@ -3,7 +3,7 @@
 ## v1 Requirements (GreedMind MVP)
 
 ### [CORE] Core Infrastructure
-- [ ] **CORE-01**: 한국투자증권 Open Trading API (KIS) OAuth2 인증 및 토큰 관리 시스템 구축
+- [x] **CORE-01**: 한국투자증권 Open Trading API (KIS) OAuth2 인증 및 토큰 관리 시스템 구축
 - [ ] **CORE-02**: 실시간 시세 수집을 위한 웹소켓(WebSocket) 매니저 구현 (자동 재연결 및 하트비트 포함)
 - [ ] **CORE-03**: Redis 기반 실시간 데이터 버퍼링 및 OHLCV 데이터 애그리게이션 시스템 구축
 - [ ] **CORE-04**: QuestDB를 활용한 고성능 시계열 데이터 저장소 구축 (백테스팅 및 분석용)
@@ -33,7 +33,7 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CORE-01 | Phase 1 | Pending |
+| CORE-01 | Phase 1 | Complete |
 | CORE-02 | Phase 1 | Pending |
 | CORE-03 | Phase 2 | Pending |
 | CORE-04 | Phase 1 | Pending |

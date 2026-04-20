@@ -19,7 +19,7 @@
   2. WebSocket maintains connection for 24+ hours or recovers within 5 seconds of failure.
   3. Raw trade data is persisted to QuestDB and retrievable via SQL.
 **Plans**: 3 plans
-- [ ] 01-01-PLAN.md — Environment setup and KIS OAuth2 implementation.
+- [x] 01-01-PLAN.md — Environment setup and KIS OAuth2 implementation.
 - [ ] 01-02-PLAN.md — QuestDB persistence and sharded WebSocket manager.
 - [ ] 01-03-PLAN.md — End-to-end integration and verification.
 
