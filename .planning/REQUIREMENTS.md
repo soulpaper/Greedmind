@@ -29,5 +29,22 @@
 - **직접 투자 자문**: 법적 규제 준수를 위해 분석 정보만 제공하며 직접적인 자문 서비스는 배제
 - **해외 주식 지원**: v1에서는 KOSPI/KOSDAQ 종목에 집중
 
+## Traceability
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| CORE-01 | Phase 1 | Pending |
+| CORE-02 | Phase 1 | Pending |
+| CORE-03 | Phase 2 | Pending |
+| CORE-04 | Phase 1 | Pending |
+| ANALYZE-01 | Phase 2 | Pending |
+| ANALYZE-02 | Phase 3 | Pending |
+| ANALYZE-03 | Phase 3 | Pending |
+| ANALYZE-04 | Phase 3 | Pending |
+| ANALYZE-05 | Phase 4 | Pending |
+| SIGNAL-01 | Phase 5 | Pending |
+| SIGNAL-02 | Phase 4 | Pending |
+| SIGNAL-03 | Phase 5 | Pending |
+
 ---
 *Last updated: 2026-04-20 after initialization*
