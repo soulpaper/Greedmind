@@ -26,6 +26,25 @@ class AuthManager:
         
         return self._token
 
+    def get_approval_key(self):
+        """
+        Returns a WebSocket approval key.
+        """
+        url = "https://openapi.koreainvestment.com/oauth2/Approval"
+        payload = {
+            "grant_type": "client_credentials",
+            "appkey": self.app_key,
+            "secretkey": self.app_secret
+        }
+        
+        response = requests.post(url, json=payload)
+        
+        if response.status_code != 200:
+            raise Exception(f"Failed to retrieve approval key: {response.text}")
+        
+        data = response.json()
+        return data.get("approval_key")
+
     def _refresh_token(self):
         """
         Requests a new token from KIS API.
