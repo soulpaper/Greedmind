@@ -3,6 +3,7 @@ import logging
 import signal
 from src.auth import AuthManager
 from src.database import QuestDBClient
+from src.redis_client import RedisClient
 from src.websocket import KISWebSocketManager
 
 logging.basicConfig(level=logging.INFO)
@@ -12,6 +13,7 @@ class IngestionPipeline:
     def __init__(self, symbols):
         self.auth_manager = AuthManager()
         self.db_client = QuestDBClient()
+        self.redis_client = RedisClient()
         self.symbols = symbols
         self.ws_manager = KISWebSocketManager(
             auth_manager=self.auth_manager,
@@ -24,19 +26,29 @@ class IngestionPipeline:
     async def _on_ticker_received(self, data):
         """
         Callback for receiving ticker data from KIS WebSocket.
-        Saves data into QuestDB.
+        Saves data into QuestDB and buffers in Redis.
         """
         try:
             logger.debug(f"Received ticker data: {data}")
+            
+            # Persist to QuestDB
             self.db_client.insert_ticker(
                 symbol=data["symbol"],
                 price=data["price"],
                 volume=data["volume"],
                 side=data["side"]
             )
-            logger.info(f"Persisted ticker for {data['symbol']} @ {data['price']}")
+            
+            # Buffer in Redis for real-time analysis
+            self.redis_client.push_tick(data["symbol"], {
+                "price": float(data["price"]),
+                "volume": int(data["volume"]),
+                "time": data["time"]
+            })
+            
+            logger.info(f"Buffered ticker for {data['symbol']} @ {data['price']}")
         except Exception as e:
-            logger.error(f"Error persisting ticker data: {e}")
+            logger.error(f"Error processing ticker data: {e}")
 
     async def run(self):
         """
