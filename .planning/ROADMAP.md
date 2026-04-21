@@ -2,7 +2,7 @@
 
 ## Phases
 
-- [ ] **Phase 1: Foundation & Data Ingestion** - Secure KIS API connection and raw data persistence.
+- [x] **Phase 1: Foundation & Data Ingestion** - Secure KIS API connection and raw data persistence.
 - [ ] **Phase 2: Real-time State & Basic Analysis** - OHLCV aggregation and basic technical indicator engine.
 - [ ] **Phase 3: Advanced Pattern Detection** - Complex geometric and volatility pattern recognition (Cup & Handle, etc.).
 - [ ] **Phase 4: Signal Intelligence & Filtering** - Multi-indicator confluence and natural language explanation generation.
@@ -31,7 +31,10 @@
   1. 1-minute OHLCV candles are generated from ticker stream in Redis with <100ms latency.
   2. Basic indicators (MA20, RSI14) are calculated for every new candle.
   3. Python analysis engine can access 200-period windows for any tracked stock.
-**Plans**: TBD
+**Plans**: 3 plans
+- [ ] 02-01-PLAN.md — Redis integration for buffering in main ingestion pipeline.
+- [ ] 02-02-PLAN.md — Polars-based OHLCV aggregation and technical indicator engine.
+- [ ] 02-03-PLAN.md — Analysis worker implementation and end-to-end verification.
 
 ### Phase 3: Advanced Pattern Detection
 **Goal**: Detection of complex technical signals that differentiate the service.
@@ -67,8 +70,8 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Data Ingestion | 0/3 | Not started | - |
-| 2. Real-time State & Basic Analysis | 0/1 | Not started | - |
+| 1. Foundation & Data Ingestion | 1/3 | In Progress | - |
+| 2. Real-time State & Basic Analysis | 0/3 | Not started | - |
 | 3. Advanced Pattern Detection | 0/1 | Not started | - |
 | 4. Signal Intelligence & Filtering | 0/1 | Not started | - |
 | 5. Real-time Delivery & Reliability | 0/1 | Not started | - |
