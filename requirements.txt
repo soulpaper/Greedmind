@@ -7,3 +7,4 @@ pydantic
 pytest
 pytest-mock
 requests-mock
+redis
